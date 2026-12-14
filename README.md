@@ -299,7 +299,7 @@ The input tours come from `Games.py` in the [Multi-UAV Potential Game Framework]
 - `UAVs<N>_GRID13_1920_16_<strategy>_sequences.xlsx`, placed in `CA/Inputs/sequences/`
 - `UAVs<N>_GRID13_waypoints.xlsx`, placed in `CA/Inputs/waypoints/`
 
-This repository includes the 3-UAV pair. The published results used these strategies:
+This repository includes the input files for every fleet size (3–10 UAVs). The published results used these strategies:
 
 | UAVs | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|
