@@ -42,8 +42,8 @@ Takes the tours produced by `Games.py` for **3–10 UAVs** on a 13 × 13 grid an
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/Multi-UAV-Collision-Avoidance.git
-cd Multi-UAV-Collision-Avoidance
+git clone https://github.com/empersi562/Collision-Avoidance-for-Persistent-Flight-Trajectories-of-Multiple-UAVs.git
+cd Collision-Avoidance-for-Persistent-Flight-Trajectories-of-Multiple-UAVs
 ```
 
 ### Step 2: Install Dependencies
@@ -219,7 +219,7 @@ All 18 figures (three techniques × box/scatter × three intervals) are in `CA/R
 ## 📂 Project Structure
 
 ```
-Multi-UAV-Collision-Avoidance/
+Collision-Avoidance-for-Persistent-Flight-Trajectories-of-Multiple-UAVs/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
