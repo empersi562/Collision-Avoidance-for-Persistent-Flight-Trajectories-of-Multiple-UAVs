@@ -1,6 +1,3 @@
-# Collision-Avoidance-for-Persistent-Flight-Trajectories-of-Multiple-UAVs
-Repository to compliment capstone project of the same name. Meant to help the next researchers with where to continue.
-
 # Multi-UAV Collision Avoidance Framework
 
 > **Three collision-avoidance techniques (Retime, Dodge, Exchange) for UAV swarms flying persistent, reward-maximizing tours**
@@ -45,7 +42,7 @@ Takes the tours produced by `Games.py` for **3–10 UAVs** on a 13 × 13 grid an
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/<empersi562>/Multi-UAV-Collision-Avoidance.git
+git clone https://github.com/<your-username>/Multi-UAV-Collision-Avoidance.git
 cd Multi-UAV-Collision-Avoidance
 ```
 
